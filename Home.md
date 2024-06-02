@@ -3,8 +3,8 @@ Welcome to the SimpleServer wiki!
 ## Setup
 * Download [WebFramework](https://github.com/LazyPanda07/SimpleServer/releases/download/WebFrameworkSDK/WebFramework.zip) and unzip in some folder.
 * Set environment variable WebFrameworkSDK with path to that folder. For example C:\dev\WebFramework\ (last ```\``` very important)
-* Download [project template](https://github.com/LazyPanda07/SimpleServer/releases/download/Templates/Executors.zip) ```move``` to ```C:\Users\USER_NAME\Documents\Visual Studio 2022\Templates\ProjectTemplates```
-* Download [items templates](https://github.com/LazyPanda07/SimpleServer/releases/download/Templates/Items.zip) ```unzip``` to ```C:\Users\USER_NAME\Documents\Visual Studio 2022\Templates\ItemTemplates```
+* Download [project template](https://github.com/LazyPanda07/SimpleServer/releases/download/Templates/Executors.zip) ```move``` to ```C:\Users\USER_NAME\Documents\Visual Studio {Version}\Templates\ProjectTemplates```
+* Download [items templates](https://github.com/LazyPanda07/SimpleServer/releases/download/Templates/Items.zip) ```unzip``` to ```C:\Users\USER_NAME\Documents\Visual Studio {Version}\Templates\ItemTemplates```
 
 ## How to create project
 * Open Visual Studio > Create a new project > under C++ find Executors
