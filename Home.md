@@ -1,5 +1,3 @@
-Welcome to the SimpleServer wiki!
-
 ## Setup
 * Download [WebFramework](https://github.com/LazyPanda07/SimpleServer/releases/download/WebFrameworkSDK/WebFramework.zip) and unzip in some folder.
 * Set environment variable WebFrameworkSDK with path to that folder. For example C:\dev\WebFramework\ (last ```\``` very important)
